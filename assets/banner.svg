@@ -38,8 +38,8 @@
 
   <!-- terminal lines -->
   <g class="mono" font-size="15">
-    <text x="48" y="92" class="in" style="animation-delay:.1s"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> whoami</tspan></text>
-    <text x="48" y="118" class="in" style="animation-delay:.45s" fill="#8b949e">> Jefferson Rodrych  ·  Founder @ Rych-BioTech Corporation</text>
+    <text x="48" y="92" class="in" style="animation-delay:.1s"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> Who Am I?</tspan></text>
+    <text x="48" y="118" class="in" style="animation-delay:.45s" fill="#8b949e">> Jefferson Rodrych - Founder Of Rych-BioTech Corporation</text>
     <text x="48" y="144" class="in" style="animation-delay:.8s"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> cat mission.txt</tspan></text>
   </g>
 
@@ -53,7 +53,7 @@
     <circle cx="66" cy="283" r="4" fill="#3fb950"/>
     <circle cx="66" cy="283" r="4" fill="#3fb950" class="pulse" style="transform-origin:66px 283px"/>
     <text x="78" y="288" class="mono" font-size="12" fill="#3fb950">SYSTEM ONLINE</text>
-    <text x="216" y="288" class="mono" font-size="12" fill="#8b949e">Metrobough</text>
+    <text x="216" y="288" class="mono" font-size="12" fill="#8b949e">RychAvenue</text>
 
     <text x="1152" y="290" text-anchor="end" class="mono" font-size="15"><tspan fill="#3fb950">$</tspan><tspan fill="#c9d1d9"> build --future</tspan><tspan fill="#3fb950" class="blink"> █</tspan></text>
   </g>
