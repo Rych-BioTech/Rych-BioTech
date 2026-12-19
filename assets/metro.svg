@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Commit Metro: lines for PHP, SQL, JavaScript and CSS, with stops for Ryhanor features">
+  <defs>
+    <style>
+      .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+      .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif}
+      .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease-out forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      .pop{transform:scale(0);animation:pop .45s cubic-bezier(.2,1.4,.4,1) forwards}
+      @keyframes pop{to{transform:scale(1)}}
+      .hubp{opacity:0;animation:hubp 2.6s ease-out 2s infinite}
+      @keyframes hubp{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.9)}}
+      .lbl{opacity:0;animation:lbl .5s ease-out forwards}
+      @keyframes lbl{to{opacity:1}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.pop{transform:none}.lbl{opacity:1}}
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="558" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <text x="56" y="52" class="mono" font-size="13" letter-spacing=".16em" fill="#3fb950">COMMIT METRO</text>
+  <text x="56" y="86" class="sans" font-size="28" font-weight="700" letter-spacing="-.02em" fill="#f0f6fc">Every line is a language, every stop a feature</text>
+
+  <!-- lines: pathLength=1 for draw animation -->
+  <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- PHP -->
+    <path class="draw" pathLength="1" d="M 212 180 H 520 L 600 300 L 680 460 H 1120" stroke="#3fb950" style="animation-delay:.1s"/>
+    <!-- SQL -->
+    <path class="draw" pathLength="1" d="M 212 260 H 530 L 600 300 L 662 216 H 1120" stroke="#e3b341" style="animation-delay:.3s"/>
+    <!-- JS -->
+    <path class="draw" pathLength="1" d="M 212 352 H 548 L 600 300 L 660 338 H 1120" stroke="#58a6ff" style="animation-delay:.5s"/>
+    <!-- CSS -->
+    <path class="draw" pathLength="1" d="M 212 436 H 516 L 600 300" stroke="#bc8cff" style="animation-delay:.7s"/>
+  </g>
+
+  <!-- line pills -->
+  <g class="mono" font-size="13" font-weight="700">
+    <rect x="56" y="163" width="140" height="34" rx="17" fill="#3fb950"/>
+    <text x="126" y="185" text-anchor="middle" fill="#04160a">● PHP</text>
+    <rect x="56" y="243" width="140" height="34" rx="17" fill="#e3b341"/>
+    <text x="126" y="265" text-anchor="middle" fill="#1a1400">● SQL</text>
+    <rect x="56" y="335" width="140" height="34" rx="17" fill="#58a6ff"/>
+    <text x="126" y="357" text-anchor="middle" fill="#04121f">● JAVASCRIPT</text>
+    <rect x="56" y="419" width="140" height="34" rx="17" fill="#bc8cff"/>
+    <text x="126" y="441" text-anchor="middle" fill="#150826">● CSS</text>
+  </g>
+
+  <!-- stops -->
+  <g fill="#0d1117" stroke-width="5">
+    <!-- PHP left -->
+    <g class="pop" style="animation-delay:1.2s;transform-origin:330px 180px"><circle cx="330" cy="180" r="10" stroke="#3fb950"/></g>
+    <g class="pop" style="animation-delay:1.45s;transform-origin:462px 180px"><circle cx="462" cy="180" r="10" stroke="#3fb950"/></g>
+    <!-- PHP right -->
+    <g class="pop" style="animation-delay:1.7s;transform-origin:860px 460px"><circle cx="860" cy="460" r="10" stroke="#3fb950"/></g>
+    <g class="pop" style="animation-delay:1.9s;transform-origin:1010px 460px"><circle cx="1010" cy="460" r="10" stroke="#3fb950"/></g>
+    <!-- SQL left -->
+    <g class="pop" style="animation-delay:1.25s;transform-origin:350px 260px"><circle cx="350" cy="260" r="10" stroke="#e3b341"/></g>
+    <!-- SQL right -->
+    <g class="pop" style="animation-delay:1.75s;transform-origin:860px 216px"><circle cx="860" cy="216" r="10" stroke="#e3b341"/></g>
+    <g class="pop" style="animation-delay:1.95s;transform-origin:1010px 216px"><circle cx="1010" cy="216" r="10" stroke="#e3b341"/></g>
+    <!-- JS left -->
+    <g class="pop" style="animation-delay:1.3s;transform-origin:370px 352px"><circle cx="370" cy="352" r="10" stroke="#58a6ff"/></g>
+    <!-- JS right -->
+    <g class="pop" style="animation-delay:1.8s;transform-origin:870px 338px"><circle cx="870" cy="338" r="10" stroke="#58a6ff"/></g>
+    <!-- CSS left -->
+    <g class="pop" style="animation-delay:1.35s;transform-origin:360px 436px"><circle cx="360" cy="436" r="10" stroke="#bc8cff"/></g>
+  </g>
+
+  <!-- stop labels -->
+  <g class="sans" font-size="14" font-weight="600" fill="#c9d1d9" text-anchor="middle">
+    <text class="lbl" style="animation-delay:1.3s" x="330" y="158">RYHANOR CORE</text>
+    <text class="lbl" style="animation-delay:1.55s" x="462" y="158">ADMIN PANEL</text>
+    <text class="lbl" style="animation-delay:1.8s" x="860" y="438">STORE FRONT</text>
+    <text class="lbl" style="animation-delay:2s" x="1010" y="438">CASHIER</text>
+    <text class="lbl" style="animation-delay:1.35s" x="350" y="238">MYSQL DATA</text>
+    <text class="lbl" style="animation-delay:1.85s" x="860" y="194">ORDERS</text>
+    <text class="lbl" style="animation-delay:2.05s" x="1010" y="194">SESSIONS</text>
+    <text class="lbl" style="animation-delay:1.4s" x="370" y="330">QR ORDERING</text>
+    <text class="lbl" style="animation-delay:1.9s" x="870" y="316">LIVE STATUS</text>
+    <text class="lbl" style="animation-delay:1.45s" x="360" y="414">RESPONSIVE UI</text>
+  </g>
+
+  <!-- hub -->
+  <g>
+    <circle class="hubp" cx="600" cy="300" r="46" fill="none" stroke="#3fb950" stroke-width="2" style="transform-origin:600px 300px"/>
+    <circle cx="600" cy="300" r="44" fill="#0d1117" stroke="#f0f6fc" stroke-width="5"/>
+    <text x="600" y="308" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#f0f6fc">JR</text>
+    <text x="600" y="378" text-anchor="middle" class="mono" font-size="14" fill="#f0f6fc">@Rych-BioTech</text>
+  </g>
+
+  <text x="1152" y="534" text-anchor="end" class="mono" font-size="12" fill="#8b949e">github.com/Rych-BioTech</text>
+</svg>
