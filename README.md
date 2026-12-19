@@ -5,7 +5,7 @@
 <br/>
 
 ```console
-rych@biotech:~$ whoami
+rych@biotech:~$ Who Am I?
 Jefferson Rodrych
 Founder @ Rych-BioTech Corporation  ·  Metrobough
 
@@ -43,7 +43,7 @@ A self-hosted platform for restaurants, built with PHP 8 and MySQL.
 | --- | --- |
 | Guest ordering | QR code on each table opens the menu. Guest orders from the phone. |
 | Staff screens | Waiter, cashier and seat screens for real service time. |
-| SMS alerts | Order and thank-you messages through the Yoola SMS API. |
+| SMS alerts | Order and thank-you messages through a SMS API. |
 | Admin control | Platform control for businesses, menu, staff and reports. |
 | Sharing | Stable HTTPS link with Tailscale Funnel. No paid domain. |
 
@@ -60,5 +60,5 @@ Build. Break. Learn. Repeat.
 
 <div align="center">
   <br/>
-  <sub><code>Built by Jefferson Rodrych · Rych-BioTech Corporation</code></sub>
+  <sub><code>Built by Jefferson Rodrych · Rych-BioTech Corporation &2026</code></sub>
 </div>
