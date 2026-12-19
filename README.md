@@ -5,11 +5,11 @@
 <br/>
 
 ```console
-rych@biotech:~$ Who Am I?
+** Who Am I?**
 Jefferson Rodrych
 Founder @ Rych-BioTech Corporation  ·  Metrobough
 
-rych@biotech:~$ cat focus.txt
+**Focus**
 Build useful software. Ship it. Keep it running.
 Currently building Ryhanor - a full restaurant platform in PHP 8 and MySQL.
 ```
